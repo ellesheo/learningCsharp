@@ -1,4 +1,6 @@
-﻿<img width="1105" height="692" alt="image" src="screen.png" />
+﻿<img width="1015" height="744" alt="image" src="screen.png" />
+
+<img width="1297" height="268" alt="image" src="keys.png" />
 
 Вариант 1. Симуляция нагрузки
 
